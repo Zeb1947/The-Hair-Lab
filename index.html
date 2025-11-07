@@ -3,12 +3,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!--add needed meta tags-->
-    <title>The Hair Lab</title>
+    <title>The Hair Lab™ - Killarney Hair Salon</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="The Hair Lab™ in Killarney offers luxury haircuts, styling, coloring, and highlights. Book your appointment today!">
+    <meta name="keywords" content="Hair, Salon, Killarney, Haircuts, Styling, Coloring, Highlights, Blowdry">
+    <meta name="author" content="Dean Brosnan">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="The Hair Lab™ - Killarney Hair Salon">
+    <meta property="og:description" content="Luxury haircuts, styling, coloring, and highlights in Killarney. Book your appointment today!">
+    <meta property="og:image" content="assets/imgs/logo.ico">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/imgs/logo.ico">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Smooth scrolling -->
+    <style> html { scroll-behavior: smooth; } </style>
 </head>
 <body>
-    <h1>SITE UNDER CONSTRUCTION!!!!</h1>
+    <!-- HEADER -->
+    <header class="center header">
+        <h1>The Hair Lab™</h1>
+    </header>
+
+    <main>
+        <!-- HERO + GALLERY SLIDER -->
+        <section class="hero-slider">
+            <div class="slider">
+                <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1610711418282-6370c4a46b76?auto=format&fit=crop&w=1600&q=80');" aria-label="Luxury Haircuts & Styling">
+                    <div class="hero-text">
+                        <h2>Haircut Styling and Luxury Treatments</h2>
+                        <p>20 years of experience transforming hair with expert cuts and styling.</p>
+                        <a href="#booking" class="btn">Book Now</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1610484824362-4d83f79c0db3?auto=format&fit=crop&w=1600&q=80');" aria-label="Brilliant Colors & Highlights">
+                    <div class="hero-text">
+                        <h2>Brilliant Colors & Highlights</h2>
+                        <p>Express yourself with vibrant, professional coloring.</p>
+                        <a href="#booking" class="btn">Book Now</a>
+                    </div>
+                </div>
+                <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1599944107583-84b2ed3d7c8c?auto=format&fit=crop&w=1600&q=80');" aria-label="Special Occasion Hair">
+                    <div class="hero-text">
+                        <h2>Special Occasion Hair</h2>
+                        <p>Perfect styling for events and special occasions.</p>
+                        <a href="#booking" class="btn">Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <span class="prev" aria-label="Previous Slide">&#10094;</span>
+                <span class="next" aria-label="Next Slide">&#10095;</span>
+            </div>
+        </section>
+
+        <!-- HAIR SECTION -->
+        <section id="hair" class="center section">
+            <h2>Our Hair Services</h2>
+            <div class="hair-cards">
+                <div class="hair-card">
+                    <img src="assets/imgs/hair/cut.jpg" alt="Professional Haircut" loading="lazy">
+                    <h3>Haircuts & Styling</h3>
+                    <p>Professional cuts and styling for a fresh new look.</p>
+                </div>
+                <div class="hair-card">
+                    <img src="assets/imgs/hair/hightlights.jpg" alt="Hair Colouring & Highlights" loading="lazy">
+                    <h3>Colouring & Highlights</h3>
+                    <p>Vibrant, long-lasting colours and highlights tailored to you.</p>
+                </div>
+                <div class="hair-card">
+                    <img src="assets/imgs/hair/upstyling.jpg" alt="Event Hair Styling" loading="lazy">
+                    <h3>Event Hair</h3>
+                    <p>Perfect styling for special occasions and events.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="center section">
+            <h1>About Us</h1>
+            <p>The Hair Lab™ is located <strong>in the heart of Killarney town.</strong> Our stylists specialize in <strong>cuts</strong>, <strong>coloring</strong>, and <strong>styling</strong>, providing a welcoming, luxurious experience. Your hair deserves the best!</p>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="center section">
+            <h1>Our Services</h1>
+            <ul>
+                <li>Haircuts & Styling</li>
+                <li>Colouring & Highlights</li>
+                <li>Conditioning Treatments</li>
+                <li>Event Hair (no weddings)</li>
+                <li>12 Week Blowdrys</li>
+            </ul>
+        </section>
+
+        <!-- BOOKING & CONTACT -->
+        <section id="booking" class="center section">
+            <h2>Book an Appointment</h2>
+            <p>You can book via Instagram DM, Email, Text, or Phone Call:</p>
+            <ul>
+                <li>Instagram DM: <a href="https://instagram.com/amandakeanethehairlab" class="fancy-a" target="_blank">@amandakeanethehairlab</a></li>
+                <li>Email: <a href="mailto:amandalkelleher@gmail.com" class="fancy-a">amandalkelleher@gmail.com</a></li>
+                <li>Text Message: <a href="sms:+353863234756" class="fancy-a">+353 86 323 4756</a></li>
+                <li>Phone Call: <a href="tel:+353863234756" class="fancy-a">+353 86 323 4756</a></li>
+            </ul>
+            <div class="booking-buttons">
+                <a href="mailto:amandalkelleher@gmail.com" class="btn">Email Us</a>
+                <a href="https://instagram.com/amandakeanethehairlab" target="_blank" class="btn">DM on Instagram</a>
+            </div>
+        </section>
+
+        <!-- SOCIAL MEDIA -->
+        <section id="social" class="center section">
+            <h2 style="text-decoration: underline;">Follow Us</h2>
+            <ul class="social-links">
+                <li><a href="https://www.instagram.com/amandakeanethehairlab/" target="_blank">Instagram</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="center footer">
+        <p>Address: 2 Chapel Lane, Killarney, Ireland</p>
+        <p>&copy; 2025 - 2026 The Hair Lab™. All rights reserved™.</p>
+        <h6>
+            <em>Credits:</em> Site created by <strong>Dean Brosnan</strong>.<br>
+            <a href="https://github.com/Zeb1947" class="fancy-a" target="_blank">GitHub</a> |
+            <a href="https://www.youtube.com/@Zeb1947" class="fancy-a" target="_blank">YouTube</a> |
+            <a href="https://gamejolt.com/@Hikari1947" class="fancy-a" target="_blank">GameJolt</a>
+        </h6>
+    </footer>
+
     <script src="main.js"></script>
 </body>
 </html>
